@@ -1,0 +1,48 @@
+# === BookNote .gitignore ===
+
+# ───── API 키 보호 (가장 중요) ─────
+# 실제 알라딘 TTB 키가 든 Secrets.swift 는 커밋하지 않음.
+# 대신 Secrets.swift.example 템플릿만 저장소에 포함.
+BookNote/Secrets.swift
+
+# ───── Xcode ─────
+## 사용자별 설정 / 상태
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+## 빌드 산출물
+build/
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+## 오래된 Xcode 잔여물
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+## Playground
+timeline.xctimeline
+playground.xcworkspace
+
+# ───── Swift Package Manager ─────
+.build/
+.swiftpm/
+
+# ───── CocoaPods / Carthage (혹시 쓰게 되면) ─────
+Pods/
+Carthage/Build/
+
+# ───── macOS ─────
+.DS_Store
+.AppleDouble
+.LSOverride

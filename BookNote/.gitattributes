@@ -1,0 +1,8 @@
+# 모든 텍스트 파일 줄바꿈을 LF로 통일 (macOS/Xcode 기준)
+* text=auto eol=lf
+
+# 바이너리로 취급 (줄바꿈 변환 금지)
+*.png binary
+*.jpg binary
+*.pdf binary
+*.xcassets/** -text
